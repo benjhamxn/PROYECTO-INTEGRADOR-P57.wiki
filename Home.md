@@ -1,5 +1,5 @@
 ## Bienvenido a PROYECTO-INTEGRADOR-P57 - **CONTROL ATMOSFÉRICO** - wiki!
-
+# ![](https://www.geoenciclopedia.com/wp-content/uploads/2020/02/cuantos_climas_hay.jpg)
 ### Índice
 
 - [DESCRIPCIÓN DEL PROYECTO](#DESCRIPCIÓN-DEL-PROYECTO)
