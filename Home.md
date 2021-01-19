@@ -24,9 +24,9 @@ Todo el desarrollo del proyecto se lo realizará de manera cooperativa entre tod
 
                        Docente                              Materia
 ------------------------------------------------------------------------------------------------------------------
-                     Patsy Prieto                                     
+                    Patsy Prieto                                     
                                            
-                     Lina Zapata           >           1 Sistemas de Información
+                    Lina Zapata            >           1 Sistemas de Información
                                            
 
                     Rodrigo Tufiño
