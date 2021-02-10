@@ -1,4 +1,17 @@
-### `ENTREGABLES:`
-* Diseño de un Datawarehouse
-* Carga de información de la base de datos relacional al Datawarehouse
-* Reportes para ayuda a la toma de decisiones desde el almacén de datos
+## Reportes:
+- Barras:
+
+
+
+![](https://github.com/benjhamxn/PROYECTO-INTEGRADOR-P57/blob/main/PROYECTO_INTEGRADOR/GESTI%C3%93N_DE_BASE_DE_DATOS/TERCER_AVANCE/REPORTES/IMAGENES/Barras_humedad.PNG)
+
+
+
+![](https://github.com/benjhamxn/PROYECTO-INTEGRADOR-P57/blob/main/PROYECTO_INTEGRADOR/GESTI%C3%93N_DE_BASE_DE_DATOS/TERCER_AVANCE/REPORTES/IMAGENES/Barras_precipitacion.PNG)
+- Pastel:
+
+
+![](https://github.com/benjhamxn/PROYECTO-INTEGRADOR-P57/blob/main/PROYECTO_INTEGRADOR/GESTI%C3%93N_DE_BASE_DE_DATOS/TERCER_AVANCE/REPORTES/IMAGENES/Pastel_dir_vientos.PNG)
+
+
+![](https://github.com/benjhamxn/PROYECTO-INTEGRADOR-P57/blob/main/PROYECTO_INTEGRADOR/GESTI%C3%93N_DE_BASE_DE_DATOS/TERCER_AVANCE/REPORTES/IMAGENES/Pastel_vel_vientos.PNG)
